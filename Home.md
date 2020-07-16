@@ -27,9 +27,10 @@
  <img src="https://sun6-13.userapi.com/f1SngDNjy0p_wjJtU_16q0rynOB0sLGNG3mYsg/zccZevkF0AY.jpg" alt="exa1"> 
 
  The interface while processing after pressing the button:
-
- <img src="https://sun6-19.userapi.com/OW0GgL9CH-kugmUz5AQ4axpluvQapEgz9unrVg/99B1QXKm53s.jpg" alt="ex1">
+ 
  <img src="https://sun6-16.userapi.com/8nXKLQvQoX0tJ8uV510zg4PEUFnHbSiD0pJaLA/64MRTJi5tlc.jpg" alt="ex2">
+ <img src="https://sun6-19.userapi.com/OW0GgL9CH-kugmUz5AQ4axpluvQapEgz9unrVg/99B1QXKm53s.jpg" alt="ex1">
+ 
 
  Some examples after finishing building paths:
  
