@@ -17,7 +17,9 @@
  The largest problems we encountered with were:
 
  **Creating a binary occupancy grid.** Several methods were used for creating a map. Additional tool with graphic interface (Simulation Map Generator) was installed and the binary map in it was created. The problem with it was that it was unchangeable (the structures fields were read-only), so we couldn't a little bit changed maps for creating the most interesting map. As solution we created a 20*25 array consisting of boolean values, where 1 means the cell is occupied and 0 for empty cells.
+
  **Algorithm can't find a path.** We increased the number of iterations in two algorithms (RRT and RRT*) and add small functions that check if the path has been found. Otherwise it sends "Path not found" message. 
+ 
  **The _set()_ function doesn't update the window** to show the "Loading.." state. The solution was in adding "drawnow" function after it to automatically update the window.
 
 ## Presentation of the final work
